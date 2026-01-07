@@ -53,7 +53,7 @@ services:
       - /app/node_modules
     networks:
       - devbox-network
-    # command: npm run dev -- --host
+    command: npm run dev -- --host 0.0.0.0
     depends_on:
       - server
 
@@ -96,8 +96,11 @@ services:
 
 volumes:
   my_postgres_data:
+    external: true
   caddy_data:
+    external: true
   caddy_config:
+    external: true
 
 networks:
   devbox-network:

@@ -25,6 +25,7 @@
     "react-icons": "^5.4.0",
     "react-router-dom": "^7.1.1",
     "react-select": "^5.9.0",
+    "react-syntax-highlighter": "^15.6.1",
     "react-use-websocket": "^4.13.0",
     "recoil": "^0.7.7"
   },

@@ -1,6 +1,6 @@
 const OpenAI = require("openai");
 
-const AI_MODEL = "codellama-70b";
+const AI_MODEL = process.env.AI_MODEL;
 const AI_API_KEY = process.env.AI_API_KEY;
 
 const AI_CLIENT = new OpenAI({

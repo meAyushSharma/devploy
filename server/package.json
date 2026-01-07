@@ -7,7 +7,7 @@
     "start": "node index.js",
     "start:cron": "node --inspect=0.0.0.0 cronJobService.js",
     "start:all": "concurrently \"npm run start\" \"npm run start:cron\"",
-    "dev": "node --inspect=0.0.0.0 index.js"
+    "dev": "nodemon --inspect=0.0.0.0 index.js --watch .env.local"
   },
   "repository": {
     "type": "git",
