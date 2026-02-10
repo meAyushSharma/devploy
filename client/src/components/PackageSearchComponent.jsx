@@ -20,7 +20,7 @@ const PackageSearchComponent = React.memo(({requestFor, label}) => {
     const [actualUrl, setActualUrl] = useState(null);
     useEffect(() => {
         if(inputValue){
-            const updatedUrl = `http://localhost:3007/api/v1/search?q=${inputValue}&requestFor=${requestFor}`;
+            const updatedUrl = `https://server.devploynest.in/api/v1/search?q=${inputValue}&requestFor=${requestFor}`;
             setActualUrl(updatedUrl);
         }
     }, [inputValue, requestFor])
