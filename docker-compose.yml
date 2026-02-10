@@ -15,7 +15,7 @@ services:
 
 
   client:
-    image: meayush/devploy-client:v.beta.1
+    image: meayush/devploy-client:v.beta.2
     restart: always
     env_file: ./client/.env
     environment:
